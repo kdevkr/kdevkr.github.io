@@ -70,7 +70,8 @@ const vitePressOptions: UserConfig = {
       ]
     },
     workbox: {
-      globPatterns: ['**/*.{css,js,html,svg,png,ico,txt,woff2}']
+      globPatterns: ['**/*.{css,js,html,svg,png,ico,txt,woff2}'],
+      globIgnores: ['**/@localSearchIndex*.js'],
     },
     experimental: {
       includeAllowlist: true

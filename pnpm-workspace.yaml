@@ -5,7 +5,15 @@ allowBuilds:
 
 overrides:
   'ejs@3.1.10>jake': '-'
-  'vite@8.1.6>stylus': '-'
+  'vite>stylus': '-'
+  'vite': '8.1.7'
+  'cross-spawn': '7.1.2'
+  'semver': '7.8.6'
+  'terser': '5.51.4'
+  'domutils': '4.1.2'
+  'css-what': '8.1.0'
+  'glob': '14.0.9'
+  'minimatch': '11.0.27'
 
 patchedDependencies:
   'deepmerge@4.3.1': 'patches/deepmerge@4.3.1.patch'
@@ -24,3 +32,7 @@ auditConfig:
     # [workbox-build > @rollup/plugin-node-resolve > deepmerge] prototype pollution 취약점
     # 제외 사유: patches/deepmerge@4.3.1.patch 로컬 패치 적용 및 SSG 빌드 타임 한정 실행
     - GHSA-gcqx-w48m-w2h4
+
+minimumReleaseAgeExclude:
+    - '@isaacs/nonrecursive-glob-match@1.1.13'
+    - minimatch@11.0.27

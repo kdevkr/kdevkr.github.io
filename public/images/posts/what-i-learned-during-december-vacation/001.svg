@@ -1,0 +1,227 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 950" width="100%" height="100%">
+  <defs>
+    <linearGradient id="bgGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0f172a" />
+      <stop offset="100%" stop-color="#1e293b" />
+    </linearGradient>
+
+    <linearGradient id="axisGrad" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#38bdf8" stop-opacity="0.7" />
+      <stop offset="50%" stop-color="#f472b6" stop-opacity="0.7" />
+      <stop offset="100%" stop-color="#34d399" stop-opacity="0.7" />
+    </linearGradient>
+
+    <filter id="cardShadow" x="-5%" y="-10%" width="110%" height="125%">
+      <feDropShadow dx="0" dy="4" stdDeviation="6" flood-color="#000000" flood-opacity="0.3" />
+    </filter>
+  </defs>
+
+  <style>
+    .title { font-family: 'Pretendard', -apple-system, BlinkMacSystemFont, sans-serif; font-size: 18px; font-weight: 700; fill: #f8fafc; }
+    .subtitle { font-family: 'Pretendard', -apple-system, BlinkMacSystemFont, sans-serif; font-size: 12px; font-weight: 400; fill: #94a3b8; }
+    .legend { font-family: 'Pretendard', -apple-system, BlinkMacSystemFont, sans-serif; font-size: 11px; font-weight: 600; fill: #cbd5e1; }
+    .date-pill { font-family: 'JetBrains Mono', 'Pretendard', monospace; font-size: 11px; font-weight: 700; fill: #f8fafc; }
+    .card-title { font-family: 'Pretendard', -apple-system, BlinkMacSystemFont, sans-serif; font-size: 13px; font-weight: 700; fill: #f8fafc; }
+    .card-desc { font-family: 'Pretendard', -apple-system, BlinkMacSystemFont, sans-serif; font-size: 11px; font-weight: 400; fill: #cbd5e1; }
+    .badge { font-family: 'Pretendard', -apple-system, BlinkMacSystemFont, sans-serif; font-size: 10px; font-weight: 600; }
+  </style>
+
+  <!-- Background -->
+  <rect width="920" height="950" rx="16" fill="url(#bgGrad)" />
+  <rect x="1" y="1" width="918" height="948" rx="15" fill="none" stroke="#334155" stroke-width="1.2" />
+
+  <!-- Header -->
+  <text x="460" y="38" text-anchor="middle" class="title">2026년 11월 말 ~ 12월 대표 보안 침해 타임라인</text>
+  <text x="460" y="58" text-anchor="middle" class="subtitle">발생·인지·공지 시점 기준</text>
+
+  <!-- Legend -->
+  <g transform="translate(225, 76)">
+    <rect x="0" y="0" width="10" height="10" rx="3" fill="#38bdf8" />
+    <text x="16" y="9" class="legend">클라우드·위탁·금융</text>
+
+    <rect x="140" y="0" width="10" height="10" rx="3" fill="#fb923c" />
+    <text x="156" y="9" class="legend">제조·그룹사</text>
+
+    <rect x="240" y="0" width="10" height="10" rx="3" fill="#f472b6" />
+    <text x="256" y="9" class="legend">유통·교육</text>
+
+    <rect x="330" y="0" width="10" height="10" rx="3" fill="#34d399" />
+    <text x="346" y="9" class="legend">공공</text>
+  </g>
+
+  <!-- Center Vertical Axis -->
+  <line x1="460" y1="112" x2="460" y2="912" stroke="url(#axisGrad)" stroke-width="2.5" stroke-linecap="round" />
+
+  <!-- Row 0: 11.24 (Left) -->
+  <g transform="translate(0, 120)">
+    <line x1="408" y1="29" x2="428" y2="29" stroke="#34d399" stroke-width="1.5" />
+    <rect x="428" y="18" width="64" height="22" rx="11" fill="#0f172a" stroke="#34d399" stroke-width="1.5" />
+    <text x="460" y="33" text-anchor="middle" class="date-pill">11.24</text>
+    <g filter="url(#cardShadow)">
+      <rect x="24" y="0" width="384" height="58" rx="10" fill="#1e293b" stroke="#34d399" stroke-width="1.2" />
+      <rect x="24" y="0" width="5" height="58" rx="2.5" fill="#34d399" />
+      <text x="42" y="23" class="card-title">한전 파워플래너</text>
+      <text x="42" y="43" class="card-desc">서비스 일시 중단 (한 달 가까이 미재개)</text>
+    </g>
+  </g>
+
+  <!-- Row 1: 11.27 (Right) -->
+  <g transform="translate(0, 192)">
+    <line x1="492" y1="29" x2="512" y2="29" stroke="#38bdf8" stroke-width="1.5" />
+    <rect x="428" y="18" width="64" height="22" rx="11" fill="#0f172a" stroke="#38bdf8" stroke-width="1.5" />
+    <text x="460" y="33" text-anchor="middle" class="date-pill">11.27</text>
+    <g filter="url(#cardShadow)">
+      <rect x="512" y="0" width="384" height="58" rx="10" fill="#1e293b" stroke="#38bdf8" stroke-width="1.2" />
+      <rect x="512" y="0" width="5" height="58" rx="2.5" fill="#38bdf8" />
+      <text x="530" y="23" class="card-title">이수시스템</text>
+      <text x="530" y="43" class="card-desc">위탁 채용 솔루션 침해 (에코프로 등 약 3,000건)</text>
+    </g>
+  </g>
+
+  <!-- Row 2: 11.29 (Left) -->
+  <g transform="translate(0, 264)">
+    <line x1="408" y1="29" x2="428" y2="29" stroke="#38bdf8" stroke-width="1.5" />
+    <rect x="428" y="18" width="64" height="22" rx="11" fill="#0f172a" stroke="#38bdf8" stroke-width="1.5" />
+    <text x="460" y="33" text-anchor="middle" class="date-pill">11.29</text>
+    <g filter="url(#cardShadow)">
+      <rect x="24" y="0" width="384" height="58" rx="10" fill="#1e293b" stroke="#38bdf8" stroke-width="1.2" />
+      <rect x="24" y="0" width="5" height="58" rx="2.5" fill="#38bdf8" />
+      <text x="42" y="23" class="card-title">NHN클라우드 (광주 데이터센터)</text>
+      <text x="42" y="43" class="card-desc">GPU 드라이버 취약점 침입 → 페이코 600만 건 등 연쇄</text>
+    </g>
+  </g>
+
+  <!-- Row 3: 12.02~03 (Left + Right) -->
+  <g transform="translate(0, 336)">
+    <line x1="408" y1="29" x2="422" y2="29" stroke="#f472b6" stroke-width="1.5" />
+    <line x1="498" y1="29" x2="512" y2="29" stroke="#f472b6" stroke-width="1.5" />
+    <rect x="422" y="18" width="76" height="22" rx="11" fill="#0f172a" stroke="#f472b6" stroke-width="1.5" />
+    <text x="460" y="33" text-anchor="middle" class="date-pill">12.02~03</text>
+    <g filter="url(#cardShadow)">
+      <rect x="24" y="0" width="384" height="58" rx="10" fill="#1e293b" stroke="#f472b6" stroke-width="1.2" />
+      <rect x="24" y="0" width="5" height="58" rx="2.5" fill="#f472b6" />
+      <text x="42" y="23" class="card-title">CU 고객센터 (12.02)</text>
+      <text x="42" y="43" class="card-desc">상담 서버 침입 (497건 유출, 멤버십 시스템 분리)</text>
+    </g>
+    <g filter="url(#cardShadow)">
+      <rect x="512" y="0" width="384" height="58" rx="10" fill="#1e293b" stroke="#f472b6" stroke-width="1.2" />
+      <rect x="512" y="0" width="5" height="58" rx="2.5" fill="#f472b6" />
+      <text x="530" y="23" class="card-title">웅진씽크빅 (12.03)</text>
+      <text x="530" y="43" class="card-desc">외부 공격 (보름 새 6차례 공지, 16개 시스템 확대)</text>
+    </g>
+  </g>
+
+  <!-- Row 4: 12.05 (Left) -->
+  <g transform="translate(0, 408)">
+    <line x1="408" y1="29" x2="428" y2="29" stroke="#f472b6" stroke-width="1.5" />
+    <rect x="428" y="18" width="64" height="22" rx="11" fill="#0f172a" stroke="#f472b6" stroke-width="1.5" />
+    <text x="460" y="33" text-anchor="middle" class="date-pill">12.05</text>
+    <g filter="url(#cardShadow)">
+      <rect x="24" y="0" width="384" height="58" rx="10" fill="#1e293b" stroke="#f472b6" stroke-width="1.2" />
+      <rect x="24" y="0" width="5" height="58" rx="2.5" fill="#f472b6" />
+      <text x="42" y="23" class="card-title">롯데온</text>
+      <text x="42" y="43" class="card-desc">약 714만 명 유출 공지 (배송지 · 공동현관 비번 · 계좌)</text>
+    </g>
+    <rect x="512" y="15" width="124" height="28" rx="14" fill="#334155" stroke="#94a3b8" stroke-width="1" stroke-dasharray="3 2" />
+    <text x="574" y="33" text-anchor="middle" class="badge" fill="#e2e8f0">결혼식 · 신혼여행 시작</text>
+  </g>
+
+  <!-- Row 5: 12.06 (Left + Right) -->
+  <g transform="translate(0, 480)">
+    <line x1="408" y1="29" x2="428" y2="29" stroke="#fb923c" stroke-width="1.5" />
+    <line x1="492" y1="29" x2="512" y2="29" stroke="#fb923c" stroke-width="1.5" />
+    <rect x="428" y="18" width="64" height="22" rx="11" fill="#0f172a" stroke="#fb923c" stroke-width="1.5" />
+    <text x="460" y="33" text-anchor="middle" class="date-pill">12.06</text>
+    <g filter="url(#cardShadow)">
+      <rect x="24" y="0" width="384" height="58" rx="10" fill="#1e293b" stroke="#fb923c" stroke-width="1.2" />
+      <rect x="24" y="0" width="5" height="58" rx="2.5" fill="#fb923c" />
+      <text x="42" y="23" class="card-title">LG에너지솔루션</text>
+      <text x="42" y="43" class="card-desc">랜섬웨어 추정 침해 → 글로벌 15개 공장 셧다운 (87h)</text>
+    </g>
+    <g filter="url(#cardShadow)">
+      <rect x="512" y="0" width="384" height="58" rx="10" fill="#1e293b" stroke="#fb923c" stroke-width="1.2" />
+      <rect x="512" y="0" width="5" height="58" rx="2.5" fill="#fb923c" />
+      <text x="530" y="23" class="card-title">LG CNS</text>
+      <text x="530" y="43" class="card-desc">일부 계열사 VDI(클라우드 PC) 해킹 정황 · 접속 차단</text>
+    </g>
+  </g>
+
+  <!-- Row 6: 12.08 (Right) -->
+  <g transform="translate(0, 552)">
+    <line x1="492" y1="29" x2="512" y2="29" stroke="#34d399" stroke-width="1.5" />
+    <rect x="428" y="18" width="64" height="22" rx="11" fill="#0f172a" stroke="#34d399" stroke-width="1.5" />
+    <text x="460" y="33" text-anchor="middle" class="date-pill">12.08</text>
+    <g filter="url(#cardShadow)">
+      <rect x="512" y="0" width="384" height="58" rx="10" fill="#1e293b" stroke="#34d399" stroke-width="1.2" />
+      <rect x="512" y="0" width="5" height="58" rx="2.5" fill="#34d399" />
+      <text x="530" y="23" class="card-title">식약처 식의약 데이터포털</text>
+      <text x="530" y="43" class="card-desc">오픈API 비식별 필터 누락 인지 (5년 9개월간 118명)</text>
+    </g>
+  </g>
+
+  <!-- Row 7: 12.12 (Left) -->
+  <g transform="translate(0, 624)">
+    <line x1="408" y1="29" x2="428" y2="29" stroke="#38bdf8" stroke-width="1.5" />
+    <rect x="428" y="18" width="64" height="22" rx="11" fill="#0f172a" stroke="#38bdf8" stroke-width="1.5" />
+    <text x="460" y="33" text-anchor="middle" class="date-pill">12.12</text>
+    <g filter="url(#cardShadow)">
+      <rect x="24" y="0" width="384" height="58" rx="10" fill="#1e293b" stroke="#38bdf8" stroke-width="1.2" />
+      <rect x="24" y="0" width="5" height="58" rx="2.5" fill="#38bdf8" />
+      <text x="42" y="23" class="card-title">한국결제네트웍스</text>
+      <text x="42" y="43" class="card-desc">가맹점 시스템 침해 (서울대병원 결제 고객 일부 유출)</text>
+    </g>
+  </g>
+
+  <!-- Row 8: 12.23 (Left + Right) -->
+  <g transform="translate(0, 696)">
+    <line x1="408" y1="29" x2="428" y2="29" stroke="#38bdf8" stroke-width="1.5" />
+    <line x1="492" y1="29" x2="512" y2="29" stroke="#34d399" stroke-width="1.5" />
+    <rect x="428" y="18" width="64" height="22" rx="11" fill="#0f172a" stroke="#94a3b8" stroke-width="1.5" />
+    <text x="460" y="33" text-anchor="middle" class="date-pill">12.23</text>
+    <g filter="url(#cardShadow)">
+      <rect x="24" y="0" width="384" height="58" rx="10" fill="#1e293b" stroke="#38bdf8" stroke-width="1.2" />
+      <rect x="24" y="0" width="5" height="58" rx="2.5" fill="#38bdf8" />
+      <text x="42" y="23" class="card-title">네이버클라우드 NKS</text>
+      <text x="42" y="43" class="card-desc">공공 쿠버네티스 비정상 접근 · 전체 임시 인증 키 회수</text>
+    </g>
+    <g filter="url(#cardShadow)">
+      <rect x="512" y="0" width="384" height="58" rx="10" fill="#1e293b" stroke="#34d399" stroke-width="1.2" />
+      <rect x="512" y="0" width="5" height="58" rx="2.5" fill="#34d399" />
+      <text x="530" y="23" class="card-title">호주 정부 온라인 서비스</text>
+      <text x="530" y="43" class="card-desc">AI 해킹 대비 연말연시(12.23~1.4) 선제적 운영 중단</text>
+    </g>
+  </g>
+
+  <!-- Row 9: 12.24 (Left) -->
+  <g transform="translate(0, 768)">
+    <line x1="408" y1="29" x2="428" y2="29" stroke="#38bdf8" stroke-width="1.5" />
+    <rect x="428" y="18" width="64" height="22" rx="11" fill="#0f172a" stroke="#38bdf8" stroke-width="1.5" />
+    <text x="460" y="33" text-anchor="middle" class="date-pill">12.24</text>
+    <g filter="url(#cardShadow)">
+      <rect x="24" y="0" width="384" height="58" rx="10" fill="#1e293b" stroke="#38bdf8" stroke-width="1.2" />
+      <rect x="24" y="0" width="5" height="58" rx="2.5" fill="#38bdf8" />
+      <text x="42" y="23" class="card-title">현대카드 (원인 보도)</text>
+      <text x="42" y="43" class="card-desc">10년 전 외주 API 오류 · F12 응답 84만 건 노출</text>
+    </g>
+  </g>
+
+  <!-- Row 10: 12.24~25 (Left + Right) -->
+  <g transform="translate(0, 840)">
+    <line x1="408" y1="29" x2="422" y2="29" stroke="#38bdf8" stroke-width="1.5" />
+    <line x1="498" y1="29" x2="512" y2="29" stroke="#34d399" stroke-width="1.5" />
+    <rect x="422" y="18" width="76" height="22" rx="11" fill="#0f172a" stroke="#94a3b8" stroke-width="1.5" />
+    <text x="460" y="33" text-anchor="middle" class="date-pill">12.24~25</text>
+    <g filter="url(#cardShadow)">
+      <rect x="24" y="0" width="384" height="58" rx="10" fill="#1e293b" stroke="#38bdf8" stroke-width="1.2" />
+      <rect x="24" y="0" width="5" height="58" rx="2.5" fill="#38bdf8" />
+      <text x="42" y="23" class="card-title">구글 테스트 환경 · 앤트로픽</text>
+      <text x="42" y="43" class="card-desc">Gemini 4 일부 코드 유출 · 앤트로픽 침입 시도 차단</text>
+    </g>
+    <g filter="url(#cardShadow)">
+      <rect x="512" y="0" width="384" height="58" rx="10" fill="#1e293b" stroke="#34d399" stroke-width="1.2" />
+      <rect x="512" y="0" width="5" height="58" rx="2.5" fill="#34d399" />
+      <text x="530" y="23" class="card-title">관세청 여행자 세관신고 (12.25)</text>
+      <text x="530" y="43" class="card-desc">약 86만 명 이름·여권번호 유출 추정 (AI 활용 흔적)</text>
+    </g>
+  </g>
+</svg>
